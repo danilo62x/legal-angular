@@ -1,0 +1,438 @@
+{
+  "brand": "Vasconcelos & Tavares",
+  "common": {
+    "search": "Search",
+    "noResults": "No results found",
+    "previous": "Previous",
+    "next": "Next",
+    "showing": "Showing {{from}}–{{to}} of {{total}}",
+    "theme": "Theme",
+    "cancel": "Cancel",
+    "save": "Save",
+    "details": "Details",
+    "all": "All",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "nav": {
+    "areas": "Practice areas",
+    "team": "Team",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Sign in",
+    "getStarted": "Client area",
+    "dashboard": "Dashboard"
+  },
+  "appNav": {
+    "overview": "Overview",
+    "practice": "Legal",
+    "relations": "Relationships",
+    "preferences": "Preferences",
+    "dashboard": "Dashboard",
+    "cases": "Cases",
+    "deadlines": "Deadlines",
+    "hearings": "Hearings",
+    "clients": "Clients",
+    "fees": "Billing",
+    "settings": "Settings",
+    "collapse": "Collapse menu",
+    "logout": "Sign out",
+    "searchPlaceholder": "Search cases, clients...",
+    "notifications": "Notifications",
+    "proTitle": "Upcoming deadlines",
+    "proDesc": "Never miss a due date",
+    "viewDeadlines": "View deadlines"
+  },
+  "notifications": {
+    "deadline": "Deadline due: {{name}}",
+    "hearing": "Hearing scheduled: {{name}}",
+    "movement": "New docket entry: {{name}}"
+  },
+  "cookie": {
+    "title": "We use cookies",
+    "desc": "We use cookies to improve your experience.",
+    "policy": "Privacy policy",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "area": {
+    "civel": "Civil",
+    "trabalhista": "Labor",
+    "criminal": "Criminal",
+    "tributario": "Tax",
+    "familia": "Family"
+  },
+  "areaDesc": {
+    "civel": "Contracts, damages, debt collection and civil liability.",
+    "trabalhista": "Labor claims, defenses and collective bargaining.",
+    "criminal": "Criminal defense, habeas corpus and jury trials.",
+    "tributario": "Tax planning, enforcement and tax litigation.",
+    "familia": "Divorce, custody, alimony, probate and succession."
+  },
+  "areaLong": {
+    "civel": "Full representation in civil matters: drafting and reviewing contracts, debt collection, damages and credit recovery, across all instances.",
+    "trabalhista": "Preventive and litigation advice for companies and employees, including claims, defenses, expert exams and collective agreements.",
+    "criminal": "Technical defense in investigations and criminal proceedings, precautionary measures, habeas corpus and oral arguments before the courts.",
+    "tributario": "Tax planning, recovery of unduly paid taxes, defense in assessments and writs of mandamus.",
+    "familia": "Sensitive handling of divorces, asset division, custody and alimony, focusing on consensual solutions whenever possible."
+  },
+  "caseStatus": {
+    "ativo": "Active",
+    "suspenso": "Suspended",
+    "arquivado": "Archived",
+    "encerrado": "Closed"
+  },
+  "phase": {
+    "conhecimento": "Pleadings",
+    "instrucao": "Discovery",
+    "recursal": "Appeal",
+    "execucao": "Enforcement",
+    "sentenca": "Judgment"
+  },
+  "deadlineStatus": {
+    "pendente": "Pending",
+    "cumprido": "Done",
+    "perdido": "Missed"
+  },
+  "hearingType": {
+    "conciliacao": "Conciliation",
+    "instrucao": "Trial hearing",
+    "julgamento": "Judgment",
+    "una": "Single hearing"
+  },
+  "clientKind": {
+    "pf": "Individual",
+    "pj": "Company"
+  },
+  "feeKind": {
+    "contratual": "Contractual fees",
+    "sucumbencia": "Loser-pays fees",
+    "exito": "Success fee",
+    "consulta": "Consultation"
+  },
+  "feeStatus": {
+    "pago": "Paid",
+    "pendente": "Pending",
+    "atrasado": "Overdue"
+  },
+  "due": {
+    "overdueBy": "{{days}}d overdue",
+    "today": "Due today",
+    "inDays": "in {{days}}d"
+  },
+  "filters": {
+    "search": "Search by no., client, party...",
+    "allAreas": "All areas",
+    "allStatus": "All statuses",
+    "allLawyers": "All lawyers",
+    "clear": "Clear"
+  },
+  "form": {
+    "required": "Required field",
+    "min": "At least {{n}} characters",
+    "number": "Enter a valid number",
+    "positive": "Value must be positive",
+    "email": "Invalid email",
+    "choose": "Select..."
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Access the firm dashboard",
+    "registerTitle": "Create your account",
+    "registerSubtitle": "Start managing your cases in minutes",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full name",
+    "namePh": "e.g. Jane Doe, Esq.",
+    "remember": "Remember me",
+    "forgot": "Forgot password?",
+    "loginCta": "Sign in",
+    "loggingIn": "Signing in...",
+    "registerCta": "Create account",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "loginSuccess": "Signed in successfully",
+    "loginError": "Could not sign in. Check your details.",
+    "registerSuccess": "Account created successfully",
+    "demoTitle": "Demo account",
+    "demoHint": "Any email and password work."
+  },
+  "dashboard": {
+    "title": "Firm dashboard",
+    "subtitle": "Overview of cases, deadlines and hearings",
+    "activeCases": "Active cases",
+    "upcomingDeadlines": "Upcoming deadlines",
+    "weekHearings": "Hearings this week",
+    "receivableFees": "Receivable fees",
+    "ofTotal": "of {{n}} total",
+    "next14d": "Next 14 days",
+    "thisWeek": "This week",
+    "openFees": "Outstanding",
+    "movementsByPeriod": "Docket activity by period",
+    "movements": "Docket entries",
+    "movementsUnit": "entries",
+    "casesByArea": "Cases by practice area",
+    "upcomingDeadlinesTitle": "Upcoming deadlines",
+    "overdueCount": "{{n}} overdue",
+    "weekHearingsTitle": "Hearings this week",
+    "noHearings": "No hearings this week",
+    "allClear": "No upcoming deadlines",
+    "feesTotal": "Total receivable fees: {{value}}"
+  },
+  "cases": {
+    "title": "Cases",
+    "subtitle": "Track and manage all of the firm's cases",
+    "emptyTitle": "No cases found",
+    "emptyDesc": "Adjust the filters or add a new case."
+  },
+  "caseTable": {
+    "matter": "Case",
+    "client": "Client",
+    "vs": "vs.",
+    "area": "Area",
+    "status": "Status",
+    "responsible": "Lead lawyer",
+    "value": "Claim value"
+  },
+  "case": {
+    "responsibleShort": "{{name}}"
+  },
+  "caseDetail": {
+    "title": "Case detail",
+    "client": "Client",
+    "opposing": "Opposing party",
+    "document": "Document",
+    "responsible": "Lead lawyer",
+    "court": "Court / chamber",
+    "phase": "Phase",
+    "value": "Claim value",
+    "opened": "Filed on",
+    "contact": "Client contact",
+    "milestone": "Milestone",
+    "reactivate": "Reactivate",
+    "suspend": "Suspend",
+    "archive": "Archive",
+    "noMovements": "No docket entries recorded",
+    "noDeadlines": "No deadlines registered",
+    "noHearings": "No hearings scheduled",
+    "noDocuments": "No documents attached",
+    "tabs": {
+      "parties": "Parties",
+      "movements": "Docket",
+      "deadlines": "Deadlines",
+      "hearings": "Hearings",
+      "documents": "Documents"
+    }
+  },
+  "caseForm": {
+    "title": "New case",
+    "subtitle": "Register a new case for the firm",
+    "matterTitle": "Title / matter",
+    "matterPh": "e.g. Debt collection — contract",
+    "area": "Practice area",
+    "phase": "Procedural phase",
+    "client": "Client",
+    "opposing": "Opposing party",
+    "opposingPh": "e.g. XYZ Inc.",
+    "court": "Court / chamber",
+    "courtPh": "e.g. State Court — 3rd Civil Chamber",
+    "value": "Claim value (BRL)",
+    "responsible": "Lead lawyer",
+    "submit": "Create case",
+    "created": "Case created"
+  },
+  "deadlines": {
+    "title": "Deadlines",
+    "subtitle": "Track deadlines by due date and status",
+    "markDone": "Mark done",
+    "emptyTitle": "No deadlines in this view"
+  },
+  "hearings": {
+    "title": "Hearings",
+    "subtitle": "Week and month hearing agenda",
+    "week": "Week",
+    "month": "Month",
+    "upcoming": "Upcoming",
+    "online": "Virtual",
+    "emptyTitle": "No hearings",
+    "emptyDesc": "There are no hearings for the selected period."
+  },
+  "hearingForm": {
+    "title": "New hearing",
+    "subtitle": "Schedule a hearing linked to a case",
+    "case": "Case",
+    "datetime": "Date and time",
+    "type": "Type",
+    "location": "Location",
+    "locationPh": "e.g. State Court — Room 3",
+    "online": "Virtual hearing (video conference)",
+    "submit": "Schedule hearing",
+    "created": "Hearing scheduled"
+  },
+  "clients": {
+    "title": "Clients",
+    "subtitle": "Individual and corporate client records",
+    "searchPh": "Search by name or document...",
+    "cases": "cases",
+    "emptyTitle": "No clients found",
+    "fileTitle": "Client file",
+    "since": "Client since {{date}}",
+    "casesTitle": "Client cases",
+    "noCases": "No linked cases.",
+    "billingTitle": "Billing",
+    "openFees": "Outstanding: {{value}}",
+    "noFees": "No fees recorded."
+  },
+  "clientForm": {
+    "title": "New client",
+    "subtitle": "Register an individual or corporate client",
+    "name": "Name / company",
+    "namePh": "e.g. Jane Doe or XYZ Inc.",
+    "kind": "Type",
+    "document": "Tax ID",
+    "email": "Email",
+    "phone": "Phone",
+    "city": "City / state",
+    "submit": "Create client",
+    "created": "Client created"
+  },
+  "finance": {
+    "title": "Billing",
+    "subtitle": "Fees, receipts and overdue balances",
+    "receivable": "Receivable",
+    "paid": "Received",
+    "overdue": "Overdue",
+    "openFees": "Outstanding fees",
+    "settled": "Total settled",
+    "needsAttention": "Needs attention",
+    "client": "Client / case",
+    "kind": "Type",
+    "dueDate": "Due date",
+    "status": "Status",
+    "amount": "Amount"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Profile, firm and notifications",
+    "saved": "Changes saved",
+    "name": "Full name",
+    "email": "Email",
+    "oab": "Bar registration",
+    "firmName": "Firm name",
+    "tabs": {
+      "profile": "Profile",
+      "firm": "Firm",
+      "notifications": "Notifications"
+    },
+    "notif": {
+      "deadline": { "title": "Upcoming deadlines", "desc": "Alert before a deadline is due" },
+      "hearing": { "title": "Hearings", "desc": "Reminder of scheduled hearings" },
+      "movement": { "title": "Docket entries", "desc": "Notify new case movements" },
+      "weekly": { "title": "Weekly summary", "desc": "Weekly report by email" }
+    }
+  },
+  "home": {
+    "hero": {
+      "badge": "Full-service law firm",
+      "title": "Legal defense that protects what matters",
+      "subtitle": "Strategic practice in civil, labor, criminal, tax and family law, with close and transparent service.",
+      "ctaPrimary": "Book a consultation",
+      "ctaSecondary": "Practice areas",
+      "cardLabel": "Law firm"
+    },
+    "heroStats": {
+      "cases": { "value": "2,400+", "label": "Cases handled" },
+      "years": { "value": "18", "label": "Years of practice" },
+      "success": { "value": "92%", "label": "Success rate" }
+    },
+    "areas": {
+      "title": "Practice areas",
+      "subtitle": "Complete legal solutions for individuals and businesses.",
+      "viewAll": "View all areas"
+    },
+    "differentials": {
+      "title": "Why choose our firm",
+      "experience": { "title": "Experience", "desc": "Nearly two decades defending clients across all instances." },
+      "response": { "title": "Responsiveness", "desc": "Fast replies and active follow-up on every case." },
+      "transparency": { "title": "Transparency", "desc": "Case access and clear fees from the very start." },
+      "results": { "title": "Results", "desc": "Focused on effective solutions and the client's best interest." }
+    },
+    "team": {
+      "title": "Founding partners",
+      "subtitle": "Experienced professionals leading the firm.",
+      "viewAll": "Meet the whole team"
+    },
+    "testimonials": {
+      "title": "What our clients say",
+      "t1": { "quote": "They handled my labor case seriously and I got a better-than-expected outcome.", "author": "Mariana C. — Individual client" },
+      "t2": { "quote": "Impeccable tax advice; we recovered credits we didn't know we were entitled to.", "author": "MetalForte S.A. — Corporate client" },
+      "t3": { "quote": "Human, caring service during a tough divorce. I recommend them wholeheartedly.", "author": "Fernanda R. — Individual client" }
+    },
+    "cta": {
+      "title": "Need legal guidance?",
+      "subtitle": "Book a consultation and talk to one of our lawyers.",
+      "button": "Book a consultation"
+    }
+  },
+  "areasPage": {
+    "title": "Practice areas",
+    "subtitle": "Specialized, strategic practice in every branch of law."
+  },
+  "teamPage": {
+    "title": "Our team",
+    "subtitle": "Dedicated lawyers, each a specialist in their field."
+  },
+  "team": {
+    "partner": "Partner"
+  },
+  "about": {
+    "title": "About the firm",
+    "subtitle": "Tradition, ethics and dedication in law.",
+    "body1": "Vasconcelos & Tavares Law Firm has provided full legal advice to individuals and companies for 18 years, focused on strategic solutions and close service.",
+    "body2": "Our multidisciplinary team brings together specialists in the main areas of law, committed to the uncompromising defense of each client's interests.",
+    "stats": {
+      "cases": { "value": "2,400+", "label": "Cases handled" },
+      "clients": { "value": "900+", "label": "Clients" },
+      "lawyers": { "value": "12", "label": "Lawyers" },
+      "years": { "value": "18", "label": "Years of practice" }
+    },
+    "values": {
+      "ethics": { "title": "Ethics", "desc": "Conduct guided by integrity and professional confidentiality." },
+      "dedication": { "title": "Dedication", "desc": "Each case receives full, personalized attention." },
+      "excellence": { "title": "Excellence", "desc": "A constant pursuit of the best legal solution." }
+    }
+  },
+  "contact": {
+    "title": "Contact the firm",
+    "subtitle": "Book a consultation or ask your questions.",
+    "sent": "Message sent",
+    "thanksTitle": "We received your message",
+    "thanksBody": "One of our lawyers will contact you within one business day.",
+    "channels": {
+      "email": { "label": "Email", "value": "contact@vmadvocacia.com.br" },
+      "phone": { "label": "Phone", "value": "+55 (11) 4000-2000" },
+      "address": { "label": "Address", "value": "Av. Paulista, 1500 — São Paulo, SP" }
+    },
+    "form": {
+      "name": "Your name",
+      "email": "Your email",
+      "subject": "Subject",
+      "message": "Describe your case",
+      "submit": "Send message"
+    }
+  },
+  "landing": {
+    "footer": {
+      "tagline": "Full-service law firm in civil, labor, criminal, tax and family law.",
+      "legal": "Vasconcelos & Tavares is a demo template. It does not provide real legal services.",
+      "privacy": "Privacy",
+      "rights": "All rights reserved.",
+      "docs": "Documentation",
+      "help": "Help"
+    }
+  },
+  "notFound": {
+    "message": "The page you are looking for does not exist or has moved.",
+    "back": "Back to home"
+  }
+}

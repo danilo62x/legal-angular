@@ -1,0 +1,438 @@
+{
+  "brand": "Vasconcelos & Tavares",
+  "common": {
+    "search": "Buscar",
+    "noResults": "Nenhum resultado encontrado",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "showing": "Mostrando {{from}}–{{to}} de {{total}}",
+    "theme": "Tema",
+    "cancel": "Cancelar",
+    "save": "Salvar",
+    "details": "Detalhes",
+    "all": "Todos",
+    "yes": "Sim",
+    "no": "Não"
+  },
+  "nav": {
+    "areas": "Áreas de atuação",
+    "team": "Equipe",
+    "about": "Sobre",
+    "contact": "Contato",
+    "login": "Entrar",
+    "getStarted": "Área do cliente",
+    "dashboard": "Painel"
+  },
+  "appNav": {
+    "overview": "Visão geral",
+    "practice": "Jurídico",
+    "relations": "Relacionamento",
+    "preferences": "Preferências",
+    "dashboard": "Painel",
+    "cases": "Processos",
+    "deadlines": "Prazos",
+    "hearings": "Audiências",
+    "clients": "Clientes",
+    "fees": "Financeiro",
+    "settings": "Configurações",
+    "collapse": "Recolher menu",
+    "logout": "Sair",
+    "searchPlaceholder": "Buscar processos, clientes...",
+    "notifications": "Notificações",
+    "proTitle": "Próximos prazos",
+    "proDesc": "Não perca um vencimento",
+    "viewDeadlines": "Ver prazos"
+  },
+  "notifications": {
+    "deadline": "Prazo a vencer: {{name}}",
+    "hearing": "Audiência agendada: {{name}}",
+    "movement": "Novo andamento: {{name}}"
+  },
+  "cookie": {
+    "title": "Usamos cookies",
+    "desc": "Utilizamos cookies para melhorar sua experiência.",
+    "policy": "Política de privacidade",
+    "accept": "Aceitar",
+    "decline": "Recusar"
+  },
+  "area": {
+    "civel": "Cível",
+    "trabalhista": "Trabalhista",
+    "criminal": "Criminal",
+    "tributario": "Tributário",
+    "familia": "Família"
+  },
+  "areaDesc": {
+    "civel": "Contratos, indenizações, cobranças e responsabilidade civil.",
+    "trabalhista": "Reclamações, defesas e negociações trabalhistas.",
+    "criminal": "Defesa criminal, habeas corpus e tribunal do júri.",
+    "tributario": "Planejamento fiscal, execuções e contencioso tributário.",
+    "familia": "Divórcio, guarda, alimentos, inventário e sucessões."
+  },
+  "areaLong": {
+    "civel": "Atuação completa em demandas cíveis: elaboração e revisão de contratos, ações de cobrança, indenizatórias e recuperação de crédito, com acompanhamento em todas as instâncias.",
+    "trabalhista": "Assessoria preventiva e contenciosa para empresas e empregados, incluindo reclamações, defesas, perícias e acordos coletivos.",
+    "criminal": "Defesa técnica em inquéritos e ações penais, medidas cautelares, habeas corpus e sustentação oral nos tribunais.",
+    "tributario": "Planejamento tributário, recuperação de tributos pagos indevidamente, defesa em autuações e mandados de segurança.",
+    "familia": "Condução sensível de divórcios, partilhas, guarda e alimentos, com foco em soluções consensuais sempre que possível."
+  },
+  "caseStatus": {
+    "ativo": "Ativo",
+    "suspenso": "Suspenso",
+    "arquivado": "Arquivado",
+    "encerrado": "Encerrado"
+  },
+  "phase": {
+    "conhecimento": "Conhecimento",
+    "instrucao": "Instrução",
+    "recursal": "Recursal",
+    "execucao": "Execução",
+    "sentenca": "Sentença"
+  },
+  "deadlineStatus": {
+    "pendente": "Pendente",
+    "cumprido": "Cumprido",
+    "perdido": "Perdido"
+  },
+  "hearingType": {
+    "conciliacao": "Conciliação",
+    "instrucao": "Instrução",
+    "julgamento": "Julgamento",
+    "una": "Una (única)"
+  },
+  "clientKind": {
+    "pf": "Pessoa física",
+    "pj": "Pessoa jurídica"
+  },
+  "feeKind": {
+    "contratual": "Honorários contratuais",
+    "sucumbencia": "Sucumbência",
+    "exito": "Êxito",
+    "consulta": "Consulta"
+  },
+  "feeStatus": {
+    "pago": "Pago",
+    "pendente": "Pendente",
+    "atrasado": "Atrasado"
+  },
+  "due": {
+    "overdueBy": "{{days}}d em atraso",
+    "today": "Vence hoje",
+    "inDays": "em {{days}}d"
+  },
+  "filters": {
+    "search": "Buscar por nº, cliente, parte...",
+    "allAreas": "Todas as áreas",
+    "allStatus": "Todos os status",
+    "allLawyers": "Todos os responsáveis",
+    "clear": "Limpar"
+  },
+  "form": {
+    "required": "Campo obrigatório",
+    "min": "Mínimo de {{n}} caracteres",
+    "number": "Informe um número válido",
+    "positive": "O valor deve ser positivo",
+    "email": "E-mail inválido",
+    "choose": "Selecione..."
+  },
+  "auth": {
+    "loginTitle": "Bem-vindo de volta",
+    "loginSubtitle": "Acesse o painel do escritório",
+    "registerTitle": "Crie sua conta",
+    "registerSubtitle": "Comece a gerenciar seus processos em minutos",
+    "email": "E-mail",
+    "password": "Senha",
+    "name": "Nome completo",
+    "namePh": "Ex.: Dr(a). Nome Sobrenome",
+    "remember": "Lembrar de mim",
+    "forgot": "Esqueceu a senha?",
+    "loginCta": "Entrar",
+    "loggingIn": "Entrando...",
+    "registerCta": "Criar conta",
+    "noAccount": "Ainda não tem conta?",
+    "haveAccount": "Já tem uma conta?",
+    "loginSuccess": "Login realizado com sucesso",
+    "loginError": "Não foi possível entrar. Verifique os dados.",
+    "registerSuccess": "Conta criada com sucesso",
+    "demoTitle": "Conta demonstração",
+    "demoHint": "Qualquer e-mail e senha funcionam."
+  },
+  "dashboard": {
+    "title": "Painel do escritório",
+    "subtitle": "Visão geral de processos, prazos e audiências",
+    "activeCases": "Processos ativos",
+    "upcomingDeadlines": "Prazos a vencer",
+    "weekHearings": "Audiências da semana",
+    "receivableFees": "Honorários a receber",
+    "ofTotal": "de {{n}} no total",
+    "next14d": "Próximos 14 dias",
+    "thisWeek": "Esta semana",
+    "openFees": "Em aberto",
+    "movementsByPeriod": "Movimentações por período",
+    "movements": "Movimentações",
+    "movementsUnit": "andamentos",
+    "casesByArea": "Processos por área",
+    "upcomingDeadlinesTitle": "Próximos prazos",
+    "overdueCount": "{{n}} em atraso",
+    "weekHearingsTitle": "Audiências da semana",
+    "noHearings": "Nenhuma audiência esta semana",
+    "allClear": "Nenhum prazo a vencer",
+    "feesTotal": "Total de honorários a receber: {{value}}"
+  },
+  "cases": {
+    "title": "Processos",
+    "subtitle": "Acompanhe e gerencie todos os processos do escritório",
+    "emptyTitle": "Nenhum processo encontrado",
+    "emptyDesc": "Ajuste os filtros ou cadastre um novo processo."
+  },
+  "caseTable": {
+    "matter": "Processo",
+    "client": "Cliente",
+    "vs": "vs.",
+    "area": "Área",
+    "status": "Status",
+    "responsible": "Responsável",
+    "value": "Valor da causa"
+  },
+  "case": {
+    "responsibleShort": "Dr(a). {{name}}"
+  },
+  "caseDetail": {
+    "title": "Detalhe do processo",
+    "client": "Cliente",
+    "opposing": "Parte contrária",
+    "document": "Documento",
+    "responsible": "Advogado responsável",
+    "court": "Tribunal / Vara",
+    "phase": "Fase",
+    "value": "Valor da causa",
+    "opened": "Distribuição",
+    "contact": "Contato do cliente",
+    "milestone": "Marco",
+    "reactivate": "Reativar",
+    "suspend": "Suspender",
+    "archive": "Arquivar",
+    "noMovements": "Sem andamentos registrados",
+    "noDeadlines": "Sem prazos cadastrados",
+    "noHearings": "Sem audiências agendadas",
+    "noDocuments": "Sem documentos anexados",
+    "tabs": {
+      "parties": "Partes",
+      "movements": "Andamentos",
+      "deadlines": "Prazos",
+      "hearings": "Audiências",
+      "documents": "Documentos"
+    }
+  },
+  "caseForm": {
+    "title": "Novo processo",
+    "subtitle": "Cadastre um novo processo no escritório",
+    "matterTitle": "Título / assunto",
+    "matterPh": "Ex.: Ação de cobrança — contrato",
+    "area": "Área de atuação",
+    "phase": "Fase processual",
+    "client": "Cliente",
+    "opposing": "Parte contrária",
+    "opposingPh": "Ex.: Empresa XYZ Ltda",
+    "court": "Tribunal / Vara",
+    "courtPh": "Ex.: TJSP — 3ª Vara Cível",
+    "value": "Valor da causa (R$)",
+    "responsible": "Advogado responsável",
+    "submit": "Cadastrar processo",
+    "created": "Processo cadastrado"
+  },
+  "deadlines": {
+    "title": "Prazos",
+    "subtitle": "Controle de prazos por vencimento e status",
+    "markDone": "Cumprir",
+    "emptyTitle": "Nenhum prazo nesta visão"
+  },
+  "hearings": {
+    "title": "Audiências",
+    "subtitle": "Agenda de audiências da semana e do mês",
+    "week": "Semana",
+    "month": "Mês",
+    "upcoming": "Próximas",
+    "online": "Virtual",
+    "emptyTitle": "Nenhuma audiência",
+    "emptyDesc": "Não há audiências para o período selecionado."
+  },
+  "hearingForm": {
+    "title": "Nova audiência",
+    "subtitle": "Agende uma audiência vinculada a um processo",
+    "case": "Processo",
+    "datetime": "Data e hora",
+    "type": "Tipo",
+    "location": "Local",
+    "locationPh": "Ex.: TJSP — Sala 3",
+    "online": "Audiência virtual (videoconferência)",
+    "submit": "Agendar audiência",
+    "created": "Audiência agendada"
+  },
+  "clients": {
+    "title": "Clientes",
+    "subtitle": "Cadastro de clientes pessoa física e jurídica",
+    "searchPh": "Buscar por nome ou documento...",
+    "cases": "processos",
+    "emptyTitle": "Nenhum cliente encontrado",
+    "fileTitle": "Ficha do cliente",
+    "since": "Cliente desde {{date}}",
+    "casesTitle": "Processos do cliente",
+    "noCases": "Nenhum processo vinculado.",
+    "billingTitle": "Financeiro",
+    "openFees": "Em aberto: {{value}}",
+    "noFees": "Nenhum honorário registrado."
+  },
+  "clientForm": {
+    "title": "Novo cliente",
+    "subtitle": "Cadastre um cliente pessoa física ou jurídica",
+    "name": "Nome / razão social",
+    "namePh": "Ex.: Maria Silva ou Empresa XYZ Ltda",
+    "kind": "Tipo",
+    "document": "CPF / CNPJ",
+    "email": "E-mail",
+    "phone": "Telefone",
+    "city": "Cidade / UF",
+    "submit": "Cadastrar cliente",
+    "created": "Cliente cadastrado"
+  },
+  "finance": {
+    "title": "Financeiro",
+    "subtitle": "Honorários, recebimentos e inadimplência",
+    "receivable": "A receber",
+    "paid": "Recebido",
+    "overdue": "Em atraso",
+    "openFees": "Honorários em aberto",
+    "settled": "Total quitado",
+    "needsAttention": "Requer atenção",
+    "client": "Cliente / processo",
+    "kind": "Tipo",
+    "dueDate": "Vencimento",
+    "status": "Status",
+    "amount": "Valor"
+  },
+  "settings": {
+    "title": "Configurações",
+    "subtitle": "Perfil, escritório e notificações",
+    "saved": "Alterações salvas",
+    "name": "Nome completo",
+    "email": "E-mail",
+    "oab": "Inscrição OAB",
+    "firmName": "Nome do escritório",
+    "tabs": {
+      "profile": "Perfil",
+      "firm": "Escritório",
+      "notifications": "Notificações"
+    },
+    "notif": {
+      "deadline": { "title": "Prazos a vencer", "desc": "Aviso antes do vencimento de um prazo" },
+      "hearing": { "title": "Audiências", "desc": "Lembrete de audiências agendadas" },
+      "movement": { "title": "Andamentos", "desc": "Notificar novas movimentações processuais" },
+      "weekly": { "title": "Resumo semanal", "desc": "Relatório semanal por e-mail" }
+    }
+  },
+  "home": {
+    "hero": {
+      "badge": "Advocacia full service",
+      "title": "Defesa jurídica que protege o que importa",
+      "subtitle": "Atuação estratégica em direito cível, trabalhista, criminal, tributário e de família, com atendimento próximo e transparente.",
+      "ctaPrimary": "Agende uma consulta",
+      "ctaSecondary": "Áreas de atuação",
+      "cardLabel": "Escritório de advocacia"
+    },
+    "heroStats": {
+      "cases": { "value": "2.400+", "label": "Casos atendidos" },
+      "years": { "value": "18", "label": "Anos de atuação" },
+      "success": { "value": "92%", "label": "Índice de êxito" }
+    },
+    "areas": {
+      "title": "Áreas de atuação",
+      "subtitle": "Soluções jurídicas completas para pessoas e empresas.",
+      "viewAll": "Ver todas as áreas"
+    },
+    "differentials": {
+      "title": "Por que escolher nosso escritório",
+      "experience": { "title": "Experiência", "desc": "Quase duas décadas defendendo clientes em todas as instâncias." },
+      "response": { "title": "Agilidade", "desc": "Resposta rápida e acompanhamento ativo de cada processo." },
+      "transparency": { "title": "Transparência", "desc": "Acesso ao andamento e honorários claros desde o início." },
+      "results": { "title": "Resultados", "desc": "Foco em soluções eficazes e no melhor interesse do cliente." }
+    },
+    "team": {
+      "title": "Sócios fundadores",
+      "subtitle": "Profissionais experientes à frente do escritório.",
+      "viewAll": "Conheça toda a equipe"
+    },
+    "testimonials": {
+      "title": "O que dizem nossos clientes",
+      "t1": { "quote": "Conduziram meu processo trabalhista com seriedade e obtive um resultado acima do esperado.", "author": "Mariana C. — Cliente PF" },
+      "t2": { "quote": "Assessoria tributária impecável; recuperamos créditos que nem sabíamos ter direito.", "author": "MetalForte S.A. — Cliente PJ" },
+      "t3": { "quote": "Atendimento humano em um momento difícil de divórcio. Recomendo de olhos fechados.", "author": "Fernanda R. — Cliente PF" }
+    },
+    "cta": {
+      "title": "Precisa de orientação jurídica?",
+      "subtitle": "Agende uma consulta e converse com um de nossos advogados.",
+      "button": "Agende uma consulta"
+    }
+  },
+  "areasPage": {
+    "title": "Áreas de atuação",
+    "subtitle": "Atuação especializada e estratégica em cada ramo do direito."
+  },
+  "teamPage": {
+    "title": "Nossa equipe",
+    "subtitle": "Advogados dedicados, cada um especialista em sua área."
+  },
+  "team": {
+    "partner": "Sócio(a)"
+  },
+  "about": {
+    "title": "Sobre o escritório",
+    "subtitle": "Tradição, ética e dedicação na advocacia.",
+    "body1": "O Vasconcelos & Tavares Advocacia atua há 18 anos oferecendo assessoria jurídica completa a pessoas físicas e empresas, com foco em soluções estratégicas e atendimento próximo.",
+    "body2": "Nossa equipe multidisciplinar reúne especialistas nas principais áreas do direito, comprometidos com a defesa intransigente dos interesses de cada cliente.",
+    "stats": {
+      "cases": { "value": "2.400+", "label": "Casos atendidos" },
+      "clients": { "value": "900+", "label": "Clientes" },
+      "lawyers": { "value": "12", "label": "Advogados" },
+      "years": { "value": "18", "label": "Anos de atuação" }
+    },
+    "values": {
+      "ethics": { "title": "Ética", "desc": "Conduta pautada pela integridade e pelo sigilo profissional." },
+      "dedication": { "title": "Dedicação", "desc": "Cada caso recebe atenção integral e personalizada." },
+      "excellence": { "title": "Excelência", "desc": "Busca constante pela melhor solução jurídica." }
+    }
+  },
+  "contact": {
+    "title": "Fale com o escritório",
+    "subtitle": "Agende uma consulta ou tire suas dúvidas.",
+    "sent": "Mensagem enviada",
+    "thanksTitle": "Recebemos sua mensagem",
+    "thanksBody": "Um de nossos advogados entrará em contato em até um dia útil.",
+    "channels": {
+      "email": { "label": "E-mail", "value": "contato@vmadvocacia.com.br" },
+      "phone": { "label": "Telefone", "value": "+55 (11) 4000-2000" },
+      "address": { "label": "Endereço", "value": "Av. Paulista, 1500 — São Paulo, SP" }
+    },
+    "form": {
+      "name": "Seu nome",
+      "email": "Seu e-mail",
+      "subject": "Assunto",
+      "message": "Descreva seu caso",
+      "submit": "Enviar mensagem"
+    }
+  },
+  "landing": {
+    "footer": {
+      "tagline": "Advocacia full service em direito cível, trabalhista, criminal, tributário e de família.",
+      "legal": "Vasconcelos & Tavares é um template de demonstração. Não presta serviços jurídicos reais.",
+      "privacy": "Privacidade",
+      "rights": "Todos os direitos reservados.",
+      "docs": "Documentação",
+      "help": "Ajuda"
+    }
+  },
+  "notFound": {
+    "message": "A página que você procura não existe ou foi movida.",
+    "back": "Voltar ao início"
+  }
+}
